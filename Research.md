@@ -1,4 +1,4 @@
-##Tools and technologies for the Golang-252-Telegram-Bot-Game!
+## Tools and technologies for the Golang-252-Telegram-Bot-Game! ##
 * GO
 * PostgreSQL
 * Redis
